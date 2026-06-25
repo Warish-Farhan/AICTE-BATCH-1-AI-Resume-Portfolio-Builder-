@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume & Portfolio Generator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 AI Resume & Portfolio Generator</h1>
+
+    <p class="subtitle">
+        Create ATS-Friendly Resumes and Professional Portfolio Content using Gemini AI
+    </p>
+
+    <form action="/generate" method="POST">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Full Name"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            required
+        >
+
+        <input
+            type="text"
+            name="phone"
+            placeholder="Phone Number"
+            required
+        >
+
+        <input
+            type="text"
+            name="job_role"
+            placeholder="Target Job Role"
+            required
+        >
+
+        <textarea
+            class="full-width"
+            name="education"
+            placeholder="Education Details"
+            required
+        ></textarea>
+
+        <textarea
+            class="full-width"
+            name="skills"
+            placeholder="Skills (Python, AI, Web Development, etc.)"
+            required
+        ></textarea>
+
+        <textarea
+            class="full-width"
+            name="projects"
+            placeholder="Projects"
+            required
+        ></textarea>
+
+        <textarea
+            class="full-width"
+            name="internships"
+            placeholder="Internships / Experience"
+        ></textarea>
+
+        <textarea
+            class="full-width"
+            name="certifications"
+            placeholder="Certifications"
+        ></textarea>
+
+        <input
+            type="url"
+            name="linkedin"
+            placeholder="LinkedIn Profile URL"
+        >
+
+        <input
+            type="url"
+            name="github"
+            placeholder="GitHub Profile URL"
+        >
+
+        <button type="submit">
+            🚀 Generate AI Resume
+        </button>
+        <a href="/project" class="project-link">
+    <button type="button" class="feature-btn">
+        💡 AI Project Generator
+    </button>
+       </a>
+       
+
+    </form>
+
+</body>
+</html>

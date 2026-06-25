@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Project Generator</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💡 AI Project Generator</h1>
+
+    <form action="/generate-project" method="POST">
+
+        <input type="text"
+               name="domain"
+               placeholder="Domain (Java, Python, AI)"
+               required>
+
+        <input type="text"
+               name="level"
+               placeholder="Difficulty Level"
+               required>
+
+        <input type="text"
+               name="project_type"
+               placeholder="Mini Project / Major Project"
+               required>
+
+        <button type="submit">
+            Generate Project
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

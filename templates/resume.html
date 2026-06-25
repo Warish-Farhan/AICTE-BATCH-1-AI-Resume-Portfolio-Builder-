@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generated Resume</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="resume">
+
+    <div class="resume-header">
+
+        <h1>{{ name }}</h1>
+
+        <div class="contact">
+
+            <p>📧 {{ email }}</p>
+
+            <p>📱 {{ phone }}</p>
+
+            <p>
+                🔗 LinkedIn:
+                <a href="{{ linkedin }}" target="_blank">
+                    View Profile
+                </a>
+            </p>
+
+            <p>
+                💻 GitHub:
+                <a href="{{ github }}" target="_blank">
+                    View Projects
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <h2>🤖 AI Generated Resume & Portfolio</h2>
+
+    <div class="ai-content">
+
+        <pre>{{ result }}</pre>
+
+    </div>
+
+    <br>
+
+    <button onclick="window.print()">
+        📄 Download / Save as PDF
+    </button>
+
+</div>
+
+</body>
+</html>
